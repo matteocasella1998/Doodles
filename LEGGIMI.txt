@@ -1,9 +1,0 @@
-SCARABOCCHI QR OFFLINE — v4.1 silenziosa, 3–7 giocatori
-
-AGGIORNAMENTO GITHUB PAGES: estrai lo ZIP e sostituisci i file nella cartella principale del repository (index.html, sw.js e altri file). Commit changes. Quando GitHub Pages ha pubblicato, apri l'app con internet attivo, chiudila e riaprila fino alla scritta v4.1. Inizia una nuova partita su tutti i telefoni. Prova la modalità aereo prima della partenza.
-
-Tutti impostano lo stesso numero di giocatori, gli stessi nomi nello stesso ordine e lo stesso numero di manche. Il posto 1 è il coordinatore e gioca normalmente. Gli altri inseriscono il codice stanza e selezionano il proprio posto.
-
-Ogni manche: il coordinatore estrae e distribuisce i codici personali di 5 cifre. Tutti vedono le parole e il proprio numero. Il coordinatore avvia 30 secondi. Il timer è silenzioso: prova a vibrare sui dispositivi compatibili e mostra TEMPO SCADUTO fino alla conferma. Su iPhone la vibrazione web non è supportata: tieni il telefono in vista. Lo schermo viene mantenuto acceso se il browser consente Screen Wake Lock. Gli altri premono Tempo scaduto quando il coordinatore fa cenno. Mostrate un disegno alla volta nell'ordine dei posti. Confermate tutti i voti individualmente. Il coordinatore raccoglie i codici dei voti, poi mostra il codice dei risultati agli altri. La lunghezza dei codici dipende dal numero di giocatori. Con gruppi numerosi il codice dei risultati è lungo (fino a 26 cifre con 7 giocatori): è possibile usare il QR sui browser compatibili.
-
-La scansione richiede BarcodeDetector, non disponibile universalmente; la digitazione manuale funziona anche senza fotocamera. Nessuna connessione durante il gioco. I codici sono offuscati, non cifrati in modo sicuro. La partita è salvata localmente quando il browser lo permette. Non cambiare identità durante la partita. Nessun suono viene riprodotto dall'app.
