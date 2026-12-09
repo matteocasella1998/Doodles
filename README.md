@@ -1,2 +1,0 @@
-# Doodles
-GdT offline
