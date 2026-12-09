@@ -1,0 +1,19 @@
+SCARABOCCHI QR OFFLINE — versione per esattamente 3 giocatori
+
+Prima del viaggio (serve internet solo per questa configurazione):
+1. Estrai lo ZIP. Pubblica i file della cartella su un hosting statico HTTPS, ad esempio Netlify Drop (carica la cartella estratta, non il suo contenitore).
+2. Apri lo stesso URL su tutti e tre i telefoni. Su iPhone usa Safari > Condividi > Aggiungi alla schermata Home; su Android usa Chrome > Installa app, se disponibile.
+3. Apri l'app installata su ciascuno, aspetta "Cache offline pronta", attiva modalità aereo e prova una partita da 3 manche. Non cancellare i dati del browser.
+4. Sul treno: nomi, ordine e numero di manche identici per tutti. Il posto 1 è il coordinatore e gioca normalmente. Gli altri selezionano posto 2/3 e inseriscono il codice stanza.
+
+Ogni manche:
+- Il coordinatore estrae una carta e mostra a ciascuno il suo codice personale di 5 cifre.
+- Gli amici inseriscono/scansionano il proprio codice; tutti vedono le tre parole e il proprio numero.
+- Il coordinatore avvia 30 secondi e dà il via a voce. Alla fine gli amici premono Tempo scaduto.
+- Mostrate un disegno alla volta nell'ordine dei posti. Confermate i voti individualmente e passate al disegno seguente quando tutti hanno finito. Non mostrate il voto.
+- I due amici mostrano al coordinatore ciascuno il proprio codice di 4 cifre. Il coordinatore li inserisce e vede la classifica.
+- Per avere anche sugli altri telefoni i risultati, entrambi inseriscono lo stesso codice di 7 cifre mostrato dal coordinatore. Poi tutti avanzano alla prossima manche.
+
+Il QR è una rappresentazione del codice numerico. La scansione nell'app richiede il supporto BarcodeDetector del browser, non sempre disponibile su iPhone. Se non funziona, digita il codice: tutte le funzioni del gioco restano disponibili. Non è richiesta alcuna rete in partita. Il timer è sul coordinatore, non sincronizzato automaticamente. I codici sono offuscati e controllati, non cifrati in modo crittograficamente sicuro. La riservatezza è pensata per amici che non ispezionano i dati interni. La partita è salvata localmente quando il browser lo permette. Non cambiare identità durante la partita.
+
+Test: tre sessioni Chromium isolate hanno completato 3 manche con codici manuali e classifiche coincidenti. Installazione PWA, fotocamera e cache offline non verificate su telefoni fisici.
